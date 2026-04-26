@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --cor-primaria: #3498db;
+            --cor-secundaria: #2c3e50;
+            --cor-fundo: #a4bed0;
+            --cor-branco: #ffffff;
+            --cor-texto: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background: linear-gradient(90deg, var(--cor-secundaria), #1c2b3a);
+            color: var(--cor-branco);
+            padding: 20px 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 100px auto 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section h2 {
+            border-left: 6px solid var(--cor-primaria);
+            padding-left: 20px;
+            color: var(--cor-secundaria);
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .card {
+            background-color: var(--cor-branco);
+            border-left: 6px solid var(--cor-primaria);
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1s ease-in;
+        }
+
+        .card i {
+            margin-right: 10px;
+            color: var(--cor-primaria);
+        }
+
+        .download-btn {
+            display: inline-block;
+            background-color: var(--cor-primaria);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #217dbb;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>WebSausen</h1>
+        <p>Inovação Web tecnológica</p>
+    </header>
+    <div class="container">
+        <a href="#" class="download-btn"><i class="fa-solid fa-file-arrow-down"></i> Baixar portifólio em PDF</a>
+        <section>
+            <h2><i class="fa-solid fa-mobile-screen"></i>Desenvolvimento de Sites</h2>
+            <div class="card">
+                <strong> <i class="fa-solid fa-truck-fast"></i>Site Institucional para Escritório de Advocacia</strong>
+                <ul>
+                    <li>Páginas de apresentação, equipe e áreas de atuação</li>
+                    <li>Formulário de contato e blog jurídico</li>
+                    <li>Tecnologias: HTML, CSS, WordPress</li>
+                </ul>
+            </div>
+            <div class="card">
+                <strong><i class="fa-solid fa-cart-shopping"></i>Loja Virtual de Roupas</strong>
+                <ul>
+                    <li>Carrinho de compras, pagamento online</li>
+                    <li>Design responsivo</li>
+                    <li>Tecnologias: React, Node.js, Firebase</li>
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2><i class="fa-solid fa-mobile-screen"></i>Desenvolvimento Mobile</h2>
+            <div class="card">
+                <strong><i class="fa-solid fa-truck-fast"></i>App de Entregas locais</strong>
+                <ul>
+                    <li>Cadastro de usúarios, rastreamento em tempo real</li>
+                    <li>Notificações push</li>
+                    <li>React Native, Google Maps API</li>
+                </ul>
+            </div>
+            <div class="card"><strong><i class="fa-solid fa-coins"></i>App de Finanças Pessoais</strong>
+                <ul>
+                    <li>Controle de gastos e geração de relatórios</li>
+                    <li>Armazenamento local e em nuvem</li>
+                    <li>Flutter, SQLite, Firestore</li>
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2><i class="fa-solid fa-gears"></i>Consultoria em Sofware</h2>
+            <div class="card">
+                <strong>
+                    <i class="fa-solid fa-screwdriver-wrench"></i>Consultoria em Sofware</strong>
+                <ul>
+                    <li>Análise de código-donte e arquitetura</li>
+                    <li>Recomendações de refatoração e segurança</li>
+                </ul>
+            </div>
+            <div class="card">
+                <strong><i class="fa-solid fa-chalkboard-user"></i>Mentoria Técnica para Equipes</strong>
+                <ul>
+                    <li>Boas práticas em versionamentos, testes e deplay</li>
+                    <li>Revisão de código e suporte técnico</li>
+                </ul>
+
+            </div>
+        </section>
+    </div>
+
+    <a class="whatsapp" href="#" title="Fale conosco no Whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <footer>
+        <p>Contato: contato@websausen.com.br | (11)99999-9999</p>
+        <p>&copy; 2025 Websausen</p>
+    </footer>
+</body>
+
+</html>
